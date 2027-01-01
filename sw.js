@@ -1,6 +1,6 @@
-const CACHE = "keepup-shell-7fbb43f555";
+const CACHE = "keepup-shell-000d755028";
 
-const PRECACHE = ["./","index.html","manifest.webmanifest","favicon.svg","icon-192.png","icon-512.png","assets/icon-192-CLV-4QYc.png","assets/index-D9kFLDpe.js","assets/index-DSywhDsk.css","assets/pdf-hsKpwwf3.js","assets/pdf.worker.min-CIqJB0yW.mjs"];
+const PRECACHE = ["./","index.html","manifest.webmanifest","favicon.svg","icon-192.png","icon-512.png","assets/icon-192-CLV-4QYc.png","assets/index-BK5K-Ygf.js","assets/index-BPuAeXXL.css","assets/pdf-HhuNBIlw.js","assets/pdf.worker.min-CIqJB0yW.mjs"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
